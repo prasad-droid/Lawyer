@@ -1,0 +1,303 @@
+/* ============================================================
+   Responsive rules — mobile-first refinements and breakpoints
+   ============================================================ */
+
+/* Large laptops / small desktops */
+@media (max-width: 1180px) {
+  :root {
+    --header-h: 76px;
+  }
+
+  .primary-nav ul {
+    gap: 0.95rem;
+  }
+
+  .primary-nav a {
+    font-size: 0.72rem;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1.4fr 1fr 1.2fr;
+  }
+
+  .footer-col--contact {
+    grid-column: 1 / -1;
+  }
+
+  .article-card {
+    grid-template-columns: 140px 1fr auto;
+    gap: 1.4rem;
+  }
+}
+
+/* Tablet landscape and below — navigation becomes a drawer */
+@media (max-width: 980px) {
+  .site-header,
+  .site-header.is-scrolled {
+    height: 72px;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+  }
+
+  .primary-nav {
+    position: fixed;
+    inset: 72px 0 0;
+    background: rgba(12, 12, 12, 0.985);
+    backdrop-filter: blur(18px);
+    border-top: 1px solid var(--line-dark);
+    overflow-y: auto;
+    visibility: hidden;
+    opacity: 0;
+    transform: translateY(-12px);
+    transition: opacity 0.35s var(--ease), transform 0.35s var(--ease), visibility 0.35s;
+  }
+
+  .primary-nav.is-open {
+    visibility: visible;
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .primary-nav ul {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 1.5rem var(--gutter) 4rem;
+    max-width: 640px;
+    margin-inline: auto;
+  }
+
+  .primary-nav li {
+    border-bottom: 1px solid var(--line-dark);
+  }
+
+  .primary-nav a {
+    display: block;
+    padding: 1rem 0.25rem;
+    font-family: var(--serif);
+    font-size: 1.55rem;
+    letter-spacing: 0;
+    color: var(--text);
+  }
+
+  .primary-nav a::after {
+    bottom: 0.65rem;
+  }
+
+  .primary-nav a.nav-contact {
+    margin-top: 1.5rem;
+    border: 1px solid rgba(176, 141, 87, 0.55);
+    padding: 0.85rem 1rem;
+    font-family: var(--sans);
+    font-size: 0.78rem;
+    text-align: center;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  .hero {
+    min-height: 760px;
+    background-position: 62% center;
+  }
+
+  .grid--4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .split,
+  .profile-layout,
+  .detail-grid,
+  .contact-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .split {
+    gap: 2.75rem;
+  }
+
+  .profile-portrait {
+    max-width: 420px;
+  }
+
+  .detail-aside {
+    max-width: 560px;
+  }
+
+  .section-head {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 1.4rem;
+  }
+}
+
+/* Tablet portrait / large phones */
+@media (max-width: 760px) {
+  :root {
+    --gutter: 1.15rem;
+    --section-y: 4.5rem;
+  }
+
+  .brand__mark,
+  .brand__logo {
+    width: 38px;
+    height: 38px;
+  }
+
+  .brand__name {
+    font-size: 1.2rem;
+  }
+
+  .brand__sub {
+    font-size: 0.48rem;
+  }
+
+  .hero {
+    min-height: 700px;
+    background-image:
+      linear-gradient(180deg, rgba(9, 9, 9, 0.86) 0%, rgba(9, 9, 9, 0.7) 60%, #101010 100%),
+      url("../assets/images/banners/hero-columns.svg");
+    background-position: 58% center;
+  }
+
+  .hero__seal {
+    width: 84px;
+    height: 84px;
+    padding: 5px;
+    margin-bottom: 1.5rem;
+  }
+
+  .hero h1 {
+    max-width: 100%;
+  }
+
+  .hero__intro {
+    margin-top: 1.2rem;
+  }
+
+  .hero__actions {
+    margin-top: 2rem;
+  }
+
+  .hero__actions .btn {
+    flex: 1 1 220px;
+  }
+
+  .hero__meta {
+    flex-wrap: wrap;
+    margin-top: 3rem;
+    font-size: 0.62rem;
+    gap: 0.7rem;
+  }
+
+  .hero__scroll {
+    display: none;
+  }
+
+  .grid--3,
+  .grid--2,
+  .grid--4 {
+    grid-template-columns: 1fr;
+  }
+
+  .notice-strip .container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.4rem;
+  }
+
+  .article-card {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  .article-card__arrow {
+    display: none;
+  }
+
+  .profile-facts,
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .footer-col--contact {
+    grid-column: auto;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+  }
+
+  .cta-band .btn {
+    display: flex;
+    width: min(100%, 320px);
+    margin: 0.5rem auto;
+  }
+
+  .whatsapp-float {
+    width: 50px;
+    height: 50px;
+    bottom: 1rem;
+    right: 1rem;
+  }
+
+  .whatsapp-float::after {
+    display: none;
+  }
+}
+
+/* Small phones */
+@media (max-width: 420px) {
+  body {
+    font-size: 15px;
+  }
+
+  .brand__sub {
+    letter-spacing: 0.2em;
+  }
+
+  h1 {
+    font-size: 2.8rem;
+  }
+
+  .page-banner h1 {
+    font-size: 2.55rem;
+  }
+
+  .hero__actions .btn {
+    min-height: 48px;
+    font-size: 0.68rem;
+    padding-inline: 1rem;
+  }
+
+  .person-card__body {
+    padding: 1.3rem;
+  }
+
+  .value-list li {
+    grid-template-columns: 38px 1fr;
+    gap: 0.8rem;
+  }
+
+
+}
+
+/* Touch devices: slightly larger hit targets */
+@media (hover: none) {
+  .menu-toggle {
+    min-width: 46px;
+    min-height: 46px;
+  }
+
+  .btn,
+  .text-link {
+    min-height: 46px;
+  }
+}

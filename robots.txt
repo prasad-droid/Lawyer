@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Sitemap URL for this deployment.
+Sitemap: https://www.iustitialawchambers.example/sitemap.xml
