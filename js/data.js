@@ -150,7 +150,7 @@ window.ILC_DATA = {
       specialization: "Civil law & litigation, family and divorce law, criminal defence, property and real estate, estate planning, legal advisory and drafting",
       intro:
         "Legal practitioner practising before the Bombay High Court and handling matters across India, with a strong foundation in litigation, advisory work and legal drafting.",
-      portrait: "roshani.jpeg",
+      portrait: "Roshani.jpeg",
       qualifications: ["B.A. LL.B."],
       experience: null,
       enrolment: null,
@@ -212,7 +212,7 @@ window.ILC_DATA = {
       specialization: "Litigation & advocacy, civil and criminal matters, legal advisory, court proceedings, dispute resolution and legal strategy",
       intro:
         "Senior legal professional based in Bengaluru with extensive experience in legal practice, litigation and court proceedings.",
-      portrait: "harish.jpeg",
+      portrait: "Harish.jpeg",
       qualifications: null,
       experience: "Senior and highly experienced legal professional",
       enrolment: null,
@@ -269,7 +269,7 @@ window.ILC_DATA = {
       specialization: "Civil and commercial litigation, corporate and business advisory, cheque bounce matters, legal drafting, family and property disputes",
       intro:
         "Legal professional with a combined commerce and law background, focused on practical legal solutions, drafting and protection of client rights.",
-      portrait: "rakshanda.jpeg",
+      portrait: "Rakshanda.jpeg",
       qualifications: ["B.Com., LL.B."],
       experience: null,
       enrolment: null,
@@ -299,9 +299,9 @@ window.ILC_DATA = {
       specialization: "Legal research and learning support",
       intro:
         "Law student pursuing a four-year B.A. LL.B., undertaking internship work in legal research and support.",
-      portrait: "shagufta.jpeg",
+      portrait: "Shagufta.jpeg",
       qualifications: [
-        "4-year B.A. LL.B. (pursuing), Mumbai University, Mumbai, 2026",
+        "4-year B.A. LL.B. (pursuing), Mumbai University, Mumbai",
         "HSC, Maharashtra Board, Mumbai",
         "SSC, Maharashtra Board, Mumbai"
       ],
