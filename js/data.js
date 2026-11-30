@@ -74,9 +74,9 @@ window.ILC_DATA = {
       sourceDesignation: "Founder & Managing Partner",
       category: "leadership",
       location: "Mumbai",
-      specialization: "Litigation, Criminal Law, Civil & Property Disputes, NDPS, POCSO, MCOCA, PMLA, FEMA, Economic Offences, Corporate & Commercial Disputes, Banking and Financial Law, and Film & Entertainment Law",
+      specialization: "Litigation, Criminal Law, Civil & Property Disputes, NDPS, POCSO, PMLA, FEMA, Economic Offences, Corporate & Commercial Disputes, Banking and Financial Law, and Film & Entertainment Law",
       intro:
-        "Adv. I. M. Pathan (B.Com, MBA (Finance), LL.B), Founder & Managing Partner. Practice areas include Litigation, Criminal Law, Civil & Property Disputes, NDPS, POCSO, MCOCA, PMLA, FEMA, Economic Offences, Corporate & Commercial Disputes, Banking and Financial Law, and Film & Entertainment Law.",
+        "Adv. I. M. Pathan (B.Com, MBA (Finance), LL.B), Founder & Managing Partner. Practice areas include Litigation, Criminal Law, Civil & Property Disputes, NDPS, POCSO, PMLA, FEMA, Economic Offences, Corporate & Commercial Disputes, Banking and Financial Law, and Film & Entertainment Law.",
       portrait: "pathan.jpeg",
       qualifications: [
         "Bachelor of Laws (LL.B), Rizvi Law College, Bandra, Mumbai",
@@ -143,8 +143,8 @@ window.ILC_DATA = {
       slug: "roshani",
       name: "Adv. Roshani Shrinath Kharvar",
       fullName: "Adv. Roshani Shrinath Kharwar",
-      designation: "Founder & Managing Partner",
-      sourceDesignation: "Advocate — Bombay High Court | Pan-India Legal Practice",
+      designation: "Co-founder & Partner",
+      sourceDesignation: "Co-founder & Partner",
       category: "leadership",
       location: "Mumbai",
       specialization: "Civil law & litigation, family and divorce law, criminal defence, property and real estate, estate planning, legal advisory and drafting",
@@ -302,8 +302,8 @@ window.ILC_DATA = {
       portrait: "shagufta.jpeg",
       qualifications: [
         "4-year B.A. LL.B. (pursuing), Mumbai University, Mumbai, 2026",
-        "HSC, Maharashtra Board, Mumbai, 2021",
-        "SSC, Maharashtra Board, Mumbai, 2021"
+        "HSC, Maharashtra Board, Mumbai",
+        "SSC, Maharashtra Board, Mumbai"
       ],
       experience: null,
       enrolment: null,

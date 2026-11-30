@@ -355,6 +355,7 @@ contact += '''
             </div>
             <p class="form-note">Fields marked * are required. Please do not send confidential or sensitive information through this form. Submission does not create an advocate-client relationship.</p>
             <button class="btn btn--gold" type="submit" style="margin-top:1.5rem"><span>Submit Enquiry</span></button>
+            <p class="form-consent-note">By submitting this form, you acknowledge that your personal information will be collected and used by Iustitia Law Chambers LLP for the purpose of responding to your enquiry, in accordance with our <a href="privacy.html">Privacy Policy</a>.</p>
             <div class="form-status" id="formStatus" role="status" hidden></div>
           </form>
           <p class="muted" style="margin-top:1.2rem;font-size:0.8rem"><strong>Implementation note:</strong> no form service is connected. Validation runs in the browser and a draft email is opened for the visitor to review and send. See <code>js/form.js</code> for the documented integration point.</p>
@@ -390,6 +391,32 @@ write("contact.html", "Contact Us", "Contact Iustitia Law Chambers LLP across of
 disc = banner("Legal Notice", "Website Disclaimer",
               "Important information about the use of this website and the limits of its content.", "Disclaimer")
 disc += '''
+    <section class="section section--paper" aria-labelledby="fullDisclaimerTitle">
+      <div class="container">
+        <div class="section-intro" data-reveal>
+          <span class="eyebrow eyebrow--dark">Full Legal Notice</span>
+          <h2 id="fullDisclaimerTitle" style="margin-top:1.2rem">Website disclaimer</h2>
+          <hr class="gold-rule" style="border-color:#b08d57">
+          <p>In accordance with the rules and professional conduct regulations of the Bar Council of India, <em>IUSTITIA LAW CHAMBERS LLP</em> does not solicit work or advertise in any manner.</p>
+          <p>By accessing this website, <em>www.iustitialawfirm.com</em>, you acknowledge and agree that:</p>
+        </div>
+        <ol class="legal-numbered" data-reveal data-delay="80">
+          <li>You are accessing this website voluntarily, on your own initiative, and without any solicitation, advertisement, invitation or inducement by IUSTITIA LAW CHAMBERS LLP or any of its members.</li>
+          <li>The information provided on this website is solely for general informational purposes and should not be construed as legal advice, opinion or consultation.</li>
+          <li>The contents of this website, including articles, descriptions and other materials, may not reflect the most recent legal developments and should not be relied upon as a substitute for professional legal advice.</li>
+          <li>Accessing, browsing, downloading or using any information from this website does not create or establish an advocate-client relationship between you and IUSTITIA LAW CHAMBERS LLP or any of its members.</li>
+          <li>Any reliance upon the information available on this website is entirely at your own discretion and risk. Visitors are advised to seek independent legal advice from a qualified advocate before taking any action based on such information.</li>
+          <li>IUSTITIA LAW CHAMBERS LLP shall not be responsible for any loss, damage or consequences arising from reliance upon the information, content or materials available on this website, including any errors, omissions or inaccuracies.</li>
+          <li>Links to third-party websites, if any, are provided solely for convenience and informational purposes. Such links shall not be construed as endorsements, recommendations, affiliations or referrals by IUSTITIA LAW CHAMBERS LLP.</li>
+          <li>Visitors are advised not to transmit confidential, privileged, commercially sensitive or personal information through the communication facilities available on this website.</li>
+          <li>All intellectual property rights in the content, text, design, graphics, logos and other materials appearing on this website belong to IUSTITIA LAW CHAMBERS LLP, unless otherwise stated. Unauthorised reproduction or use is prohibited.</li>
+          <li>We respect your privacy. Our Privacy Policy and Terms of Use explain the information we collect, how it is used, the measures adopted to protect it, and your rights regarding your personal information. Visitors are encouraged to review these policies before proceeding.</li>
+        </ol>
+        <p data-reveal>By clicking <em>&ldquo;I AGREE &amp; PROCEED&rdquo;</em>, you acknowledge that you have read and understood this disclaimer and voluntarily choose to access this website.</p>
+        <p data-reveal>For further information, please refer to our <a href="privacy.html" style="color:#896b3e;text-decoration:underline">Privacy Policy</a> and the Terms of Use set out above.</p>
+      </div>
+    </section>
+
     <section class="section" aria-labelledby="generalTitle">
       <div class="container split">
         <div data-reveal>
@@ -402,6 +429,7 @@ disc += '''
         <div class="card" data-reveal data-delay="100">
           <h3>Visitor acknowledgement</h3>
           <p>By using this website, you acknowledge that the material provided here is general information, is not legal advice, and is subject to review and update. If you do not agree, please do not rely on the content.</p>
+          <button class="btn btn--ghost btn--small" id="reviewLegalNotice" type="button" style="margin-top:1rem"><span>Review Legal Notice</span></button>
         </div>
       </div>
     </section>
@@ -449,5 +477,189 @@ disc += '''
     </section>
 '''
 write("disclaimer.html", "Website Disclaimer", "Disclaimer for Iustitia Law Chambers LLP: general information only, no legal advice, no advocate-client relationship and no confidential submissions.", disc)
+
+# ---------------- Privacy Policy ----------------
+privacy = banner("Legal", "Privacy Policy",
+                 "How IUSTITIA LAW CHAMBERS LLP collects, uses and protects personal information submitted through our contact form.",
+                 "Privacy Policy")
+privacy += '''
+    <section class="section section--paper" aria-labelledby="privacyTitle">
+      <div class="container">
+        <div class="section-intro" data-reveal>
+          <span class="eyebrow eyebrow--dark">Privacy Policy</span>
+          <h2 id="privacyTitle" style="margin-top:1.2rem">Iustitia Law Chambers LLP</h2>
+          <hr class="gold-rule" style="border-color:#b08d57">
+          <p><strong>Effective Date:</strong> 1st December 2026</p>
+        </div>
+        <div class="legal-policy" data-reveal data-delay="80">
+          <h3>1. Introduction</h3>
+          <p>Iustitia Law Chambers LLP (&ldquo;Firm&rdquo;, &ldquo;we&rdquo;, &ldquo;our&rdquo; or &ldquo;us&rdquo;) respects the privacy of visitors to our website, www.iustitialawfirm.com.</p>
+          <p>This Privacy Policy explains how we collect, use and protect the personal information submitted by visitors through the contact form available on our website.</p>
+
+          <h3>2. Information We Collect</h3>
+          <p>When you submit an enquiry through our website, we may collect the following information:</p>
+          <ul><li>Full Name</li><li>Email Address</li><li>Contact Number</li><li>Subject of Enquiry</li><li>Office Preference</li><li>Message</li></ul>
+          <p>We collect this information only when voluntarily submitted by you through our website's contact form.</p>
+
+          <h3>3. Purpose of Collection</h3>
+          <p>The information provided by you is used for the following purposes:</p>
+          <ul>
+            <li>To respond to your enquiries and messages.</li>
+            <li>To communicate with you regarding your enquiry.</li>
+            <li>To understand the nature of your request.</li>
+            <li>To identify your preferred office for communication or consultation.</li>
+            <li>To provide relevant information regarding our legal and professional services.</li>
+          </ul>
+
+          <h3>4. Disclosure of Information</h3>
+          <p>Iustitia Law Chambers LLP does not sell, rent or commercially disclose your personal information to third parties.</p>
+          <p>Your information may be accessed by authorised personnel of the Firm solely for responding to your enquiry and handling related communications.</p>
+          <p>Information may also be disclosed where required under applicable law or pursuant to a lawful order or direction of a competent authority.</p>
+
+          <h3>5. Data Security</h3>
+          <p>We take reasonable measures to protect the information submitted through our website against unauthorised access, misuse, disclosure or alteration.</p>
+          <p>However, no method of electronic transmission or storage can be guaranteed to be completely secure.</p>
+
+          <h3>6. Data Retention and Erasure</h3>
+          <p>We shall retain personal data only for as long as necessary to fulfil the purposes for which it was collected or as required under applicable law.</p>
+          <p>Where the specified purpose has been fulfilled and no legal requirement or legitimate legal basis requires further retention, the personal data shall be erased in accordance with applicable provisions of the DPDP Act and DPDP Rules.</p>
+          <p>Personal data may be retained where necessary for compliance with legal obligations or the establishment, exercise or defence of legal claims, to the extent permitted by law.</p>
+
+          <h3>7. Third-Party Links</h3>
+          <p>Our website may contain links to third-party websites. Iustitia Law Chambers LLP is not responsible for the privacy practices or content of such external websites. Visitors are advised to review their respective privacy policies.</p>
+
+          <h3>8. Changes to This Privacy Policy</h3>
+          <p>We reserve the right to update or modify this Privacy Policy from time to time. Any changes will be published on this page along with the revised date.</p>
+
+          <h3>9. Contact Us</h3>
+          <p>For any questions, concerns or requests regarding this Privacy Policy or your personal information, you may contact us at:</p>
+          <p><strong>Iustitia Law Chambers LLP</strong><br>Email: iustitialawchambers@gmail.com<br>Website: www.iustitialawfirm.com</p>
+          <p><strong>Office Address:</strong><br>7th Floor, Blue Wave Building,<br>Off New Link Road, Veera Desai Industrial Estate,<br>Andheri West, Mumbai, Maharashtra &ndash; 400053.</p>
+          <p><em>&copy; Iustitia Law Chambers LLP. All Rights Reserved.</em></p>
+        </div>
+        <p style="margin-top:1.5rem" data-reveal>Related: <a href="disclaimer.html" style="color:#896b3e;text-decoration:underline">Website Disclaimer</a> &middot; <a href="terms.html" style="color:#896b3e;text-decoration:underline">Terms of Use</a></p>
+      </div>
+    </section>
+'''
+write("privacy.html", "Privacy Policy", "Privacy policy of Iustitia Law Chambers LLP covering information collected through the contact form, how it is used, shared, secured and retained.", privacy)
+
+# ---------------- Terms of Use ----------------
+terms = banner("Legal", "Terms of Use",
+               "Terms governing access to and use of the Iustitia Law Chambers LLP website.", "Terms of Use")
+terms += '''
+    <section class="section section--paper" aria-labelledby="termsTitle">
+      <div class="container">
+        <div class="section-intro" data-reveal>
+          <span class="eyebrow eyebrow--dark">Terms of Use</span>
+          <h2 id="termsTitle" style="margin-top:1.2rem">Iustitia Law Chambers LLP</h2>
+          <hr class="gold-rule" style="border-color:#b08d57">
+          <p><strong>Effective Date:</strong> 1st December 2026</p>
+        </div>
+        <div class="legal-policy" data-reveal data-delay="80">
+          <h3>1. Introduction</h3>
+          <p>Welcome to the website of Iustitia Law Chambers LLP (&ldquo;Firm&rdquo;, &ldquo;we&rdquo;, &ldquo;our&rdquo; or &ldquo;us&rdquo;), accessible at www.iustitialawfirm.com.</p>
+          <p>These Terms of Use govern your access to and use of our website. By accessing or browsing this website, you acknowledge that you have read and understood these Terms.</p>
+          <p>If you do not agree with these Terms, you are requested to discontinue using the website.</p>
+
+          <h3>2. Purpose of the Website</h3>
+          <p>This website is maintained solely to provide general information about Iustitia Law Chambers LLP, its professional activities, office details, areas of practice and other relevant information.</p>
+          <p>The website is not intended to constitute an advertisement, solicitation, invitation or inducement to engage the professional services of the Firm or its members.</p>
+          <p>Visitors access this website voluntarily and at their own discretion.</p>
+
+          <h3>3. No Legal Advice</h3>
+          <p>All information, articles, publications, updates and other materials available on this website are provided for general informational purposes only.</p>
+          <p>Nothing contained on this website shall be construed as legal advice, a legal opinion or a substitute for professional legal consultation.</p>
+          <p>Laws, regulations and judicial interpretations may change from time to time. Visitors should not act or refrain from acting solely on the basis of information available on this website.</p>
+
+          <h3>4. No Advocate&ndash;Client Relationship</h3>
+          <p>Accessing this website, browsing its contents, submitting an enquiry through the contact form, sending an email or communicating with the Firm does not automatically establish an Advocate&ndash;Client relationship.</p>
+          <p>An Advocate&ndash;Client relationship shall arise only upon the Firm's acceptance of the engagement and completion of the necessary professional formalities.</p>
+          <p>Visitors are advised not to share confidential, privileged or sensitive legal documents through the website's contact form unless specifically requested through an appropriate communication channel.</p>
+
+          <h3>5. Intellectual Property Rights</h3>
+          <p>Unless otherwise stated, the content available on this website, including text, articles, graphics, logos, designs, photographs and other materials, belongs to or is lawfully used by Iustitia Law Chambers LLP.</p>
+          <p>No material from this website may be reproduced, copied, distributed, modified, published or commercially exploited without prior written permission from the Firm, except where permitted under applicable law.</p>
+
+          <h3>6. Accuracy of Information</h3>
+          <p>We endeavour to ensure that the information available on this website is accurate and updated.</p>
+          <p>However, Iustitia Law Chambers LLP makes no representation or warranty regarding the completeness, accuracy, reliability or currency of the information published on the website.</p>
+          <p>The Firm shall not be responsible for any action taken or omitted based solely on the information available on this website, subject to applicable law.</p>
+
+          <h3>7. Third-Party Websites</h3>
+          <p>This website may contain links to external websites or third-party resources for informational convenience.</p>
+          <p>Iustitia Law Chambers LLP does not control or endorse the content, services, privacy practices or policies of such external websites and shall not be responsible for their content or activities.</p>
+          <p>Visitors accessing third-party websites do so at their own discretion.</p>
+
+          <h3>8. Website Usage</h3>
+          <p>Visitors agree not to:</p>
+          <ul>
+            <li>Use this website for any unlawful or unauthorised purpose.</li>
+            <li>Attempt to gain unauthorised access to the website or its systems.</li>
+            <li>Upload or transmit malicious software or harmful material.</li>
+            <li>Interfere with the proper functioning or security of the website.</li>
+            <li>Reproduce or misuse website content in violation of applicable intellectual property laws.</li>
+          </ul>
+
+          <h3>9. Privacy Policy</h3>
+          <p>The collection and handling of personal information submitted through this website shall be governed by our Privacy Policy.</p>
+          <p>Visitors are encouraged to read the Privacy Policy to understand how information submitted through the website is collected, used and protected.</p>
+
+          <h3>10. Limitation of Liability</h3>
+          <p>To the extent permitted under applicable law, Iustitia Law Chambers LLP shall not be liable for any direct or indirect loss or damage arising from the use of, or inability to use, this website or reliance upon its general informational content.</p>
+          <p>Nothing in these Terms shall exclude any liability that cannot legally be excluded under applicable law.</p>
+
+          <h3>11. Amendments to Terms</h3>
+          <p>Iustitia Law Chambers LLP reserves the right to modify, update or revise these Terms of Use at any time without prior individual notice.</p>
+          <p>Any changes shall be published on this website along with the revised date. Visitors are encouraged to review this page periodically.</p>
+
+          <h3>12. Governing Law and Jurisdiction</h3>
+          <p>These Terms of Use shall be governed by and interpreted in accordance with the laws of India.</p>
+          <p>Subject to applicable law, the courts of competent jurisdiction in Mumbai, Maharashtra, shall have jurisdiction over disputes arising out of or relating to the use of this website.</p>
+
+          <h3>13. Contact Information</h3>
+          <p>For any questions or concerns regarding these Terms of Use, please contact:</p>
+          <p><strong>Iustitia Law Chambers LLP</strong><br>Email: iustitialawchambers@gmail.com<br>Website: www.iustitialawfirm.com</p>
+          <p><strong>Office Address:</strong><br>7th Floor, Blue Wave Building,<br>Off New Link Road, Veera Desai Industrial Estate,<br>Andheri West, Mumbai, Maharashtra &ndash; 400053, India.</p>
+          <p><em>&copy; Iustitia Law Chambers LLP. All Rights Reserved.</em></p>
+        </div>
+        <p style="margin-top:1.5rem" data-reveal>Related: <a href="privacy.html" style="color:#896b3e;text-decoration:underline">Privacy Policy</a> &middot; <a href="disclaimer.html" style="color:#896b3e;text-decoration:underline">Website Disclaimer</a></p>
+      </div>
+    </section>
+'''
+write("terms.html", "Terms of Use", "Terms of use for the Iustitia Law Chambers LLP website, covering website purpose, no legal advice, no advocate-client relationship, intellectual property and liability.", terms)
+
+# ---------------- Gallery ----------------
+gallery_dir = os.path.join(ROOT, "assets", "images", "gallery")
+gallery_images = []
+if os.path.isdir(gallery_dir):
+    gallery_images = sorted(
+        name for name in os.listdir(gallery_dir)
+        if name.lower().endswith((".jpg", ".jpeg", ".png", ".webp"))
+    )
+
+gallery = banner("Gallery", "Gallery",
+                 "Photographs from Iustitia Law Chambers LLP.", "Gallery")
+gallery += '''
+    <section class="section" aria-labelledby="galleryTitle">
+      <div class="container">
+        <div class="section-intro" data-reveal>
+          <span class="eyebrow">Gallery</span>
+          <h2 id="galleryTitle" style="margin-top:1.2rem">Moments from the chamber</h2>
+          <hr class="gold-rule">
+          <p>Select an image to view it full size.</p>
+        </div>
+        <div class="gallery-grid" data-reveal data-delay="80">
+'''
+for index, name in enumerate(gallery_images, 1):
+    image_url = "assets/images/gallery/" + quote(name)
+    caption = "Photograph " + str(index).zfill(2)
+    gallery += ('          <a class="gallery-item" href="' + image_url + '" aria-label="' + caption + '">'
+                '<img src="' + image_url + '" alt="' + caption + '" loading="lazy">'
+                '<span class="gallery-item__caption">' + caption + '</span></a>\n')
+gallery += '''        </div>
+      </div>
+    </section>
+'''
+write("gallery.html", "Gallery", "Photo gallery of Iustitia Law Chambers LLP.", gallery, ["gallery.js"])
 
 print("Inner page build complete.")
