@@ -187,8 +187,7 @@
   var legalBanner = null;
 
   function legalBannerMarkup() {
-    return `
-<div class="ilc-legal-banner" id="ilcLegalBanner" role="region" aria-label="Legal notice" hidden>
+    return `    <div class="ilc-legal-banner" id="ilcLegalBanner" role="region" aria-label="Legal notice" hidden>
   <div class="ilc-legal-banner__inner">
     <img class="ilc-legal-banner__mark" src="${base}assets/images/logo/iustitia-mark.svg" alt="" width="38" height="38">
     <div class="ilc-legal-banner__text">
@@ -201,7 +200,7 @@
         <a href="${base}disclaimer.html">Full Disclaimer &rarr;</a>
         <a href="${base}privacy.html">Privacy Policy &rarr;</a>
       </div>
-      <button class="btn btn--gold btn--small ilc-legal-agree" id="ilcLegalAgree" type="button"><span>I AGREE &amp; PROCEED</span></button>
+      <button class="btn btn--small ilc-legal-agree" id="ilcLegalAgree" type="button"><span>I AGREE &amp; PROCEED</span></button>
     </div>
   </div>
 </div>`;
@@ -248,4 +247,11 @@
   });
 
   if (!hasLegalConsent()) window.setTimeout(showLegalNotice, 200);
+
+  /* ---------- Loading screen ---------- */
+  // Hide loading screen after page finishes loading
+  window.addEventListener("load", function () {
+    document.body.classList.add("loaded");
+  });
+
 })();
