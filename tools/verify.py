@@ -1,4 +1,4 @@
-"""Static quality checks: links, images, offices, profiles, WhatsApp config."""
+"""Static quality checks: links, images, offices and profiles."""
 import os
 import re
 from urllib.parse import unquote
@@ -26,7 +26,6 @@ for page in pages:
 
 index_html = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
 contact_html = open(os.path.join(ROOT, "contact.html"), encoding="utf-8").read()
-data_js = open(os.path.join(ROOT, "js", "data.js"), encoding="utf-8").read()
 sitemap = open(os.path.join(ROOT, "sitemap.xml"), encoding="utf-8").read()
 
 profiles = [f for f in os.listdir(os.path.join(ROOT, "profiles")) if f.endswith(".html")]
@@ -44,7 +43,6 @@ print("Article pages:", len(articles))
 print("Office iframes in contact.html:", contact_html.count("<iframe"))
 print("Get Directions links:", contact_html.count("maps/dir"))
 print("Sitemap URLs:", sitemap.count("<loc>"))
-print("WhatsApp number configurable:", "whatsapp:" in data_js and "wa.me/" in open(os.path.join(ROOT, "js", "main.js"), encoding="utf-8").read())
 print("Portrait image files:", len([f for f in os.listdir(os.path.join(ROOT, "assets", "images", "team")) if f.lower().endswith((".svg", ".jpg", ".jpeg", ".webp"))]))
 
 if broken:

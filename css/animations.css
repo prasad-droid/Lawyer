@@ -3,8 +3,8 @@
    ============================================================ */
 
 /* Keep this opacity-only: a lingering transform on <body> would make
-   position:fixed children (popup, WhatsApp button) anchor to the document
-   instead of the viewport when the page is scrolled. */
+   position:fixed children anchor to the document instead of the viewport
+   when the page is scrolled. */
 @keyframes page-in {
   from {
     opacity: 0;
@@ -84,8 +84,7 @@ img[data-zoom]:hover {
 .primary-nav a,
 .text-link,
 .btn,
-.back-link,
-.whatsapp-float {
+.back-link {
   will-change: transform;
 }
 

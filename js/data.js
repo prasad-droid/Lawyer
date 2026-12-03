@@ -20,11 +20,7 @@ window.ILC_DATA = {
   /* Contact details supplied by the firm. Keep static HTML fallbacks in sync. */
   contact: {
     phone: "+91 7975336256",
-    whatsapp: "+91 7975336256",
-    email: "iustitialawchambers@gmail.com",
-    whatsappMessage:
-      "Hello Iustitia Law Chambers LLP, I would like to enquire about legal services. Please share the appropriate contact details.",
-    note: "Contact details supplied by the firm — verify once more before publication."
+    email: "iustitialawchambers@gmail.com"
   },
 
   offices: [
@@ -170,7 +166,7 @@ window.ILC_DATA = {
         "General Legal Advisory & Drafting — legal notices, replies, affidavits, petitions and day-to-day legal consultation"
       ],
       additional: [
-        "The source profile also highlights Bombay High Court and pan-India reach, clear and practical guidance, and dependable representation."
+        "Her practice emphasises clear and practical guidance and dependable representation before the Bombay High Court and forums across India."
       ]
     },
 
@@ -338,7 +334,7 @@ window.ILC_DATA = {
       biography: [
         "Shaikh Shagufta is a motivated and dedicated law student seeking practical legal experience, learning from experienced advocates and applying academic knowledge to real legal matters. She is responsible, hardworking and committed to building a career in the legal profession.",
         "Her skills include MS Word and basic computer skills, communication, time management, teamwork, problem-solving, attention to detail and quick learning. Her strengths include an interest in legal research and learning, good communication and interpersonal skills, observation and analytical ability, and disciplined work habits.",
-        "She has participated in academic activities and legal discussions. Personal contact details supplied in the source document have intentionally not been published on this website."
+        "She has participated in academic activities and legal discussions."
       ],
       focus: ["Legal Research", "Academic Activities", "Legal Discussions"],
       additional: null
@@ -354,7 +350,7 @@ window.ILC_DATA = {
       description:
         "Civil suits, injunctions, recovery disputes, contracts, commercial disagreements and representation across civil and appellate forums.",
       body: [
-        "The civil and commercial litigation work described in the supplied advocate profiles includes civil suits, injunctions, recovery disputes, contractual matters and commercial disagreements."
+        "Our civil and commercial litigation practice covers civil suits, injunctions, recovery disputes, contractual matters and commercial disagreements."
       ],
       services: [
         "Civil suits and injunctions", "Recovery and contractual disputes", "Commercial disagreements",
@@ -368,7 +364,7 @@ window.ILC_DATA = {
       description:
         "Bail applications, trial representation, quashing and writ remedies, and strategic defence across criminal courts.",
       body: [
-        "Criminal litigation and defence work reflected in the supplied profiles includes bail applications, trial representation, quashing and writ remedies, criminal appeals and strategic defence."
+        "Our criminal litigation and defence practice includes bail applications, trial representation, quashing and writ remedies, criminal appeals and strategic defence."
       ],
       services: [
         "Bail applications", "Trial representation", "Quashing and writ remedies",
@@ -382,7 +378,7 @@ window.ILC_DATA = {
       description:
         "Corporate legal advisory, commercial agreements and transactions, documentation, governance and business risk assessment.",
       body: [
-        "Corporate and commercial advisory themes in the supplied profile documents include agreements, documentation, shareholder and partnership matters, governance and commercial negotiations."
+        "Our corporate and commercial advisory practice covers agreements, documentation, shareholder and partnership matters, governance and commercial negotiations."
       ],
       services: [
         "Corporate legal advisory", "Commercial agreements and transactions", "Corporate documentation",
@@ -396,7 +392,7 @@ window.ILC_DATA = {
       description:
         "Banking and financial disputes, recovery and debt-related matters, financial documentation and contractual financial disputes.",
       body: [
-        "Banking, financial and recovery-related work in the supplied profiles includes financial documentation and contractual financial disputes."
+        "Our banking, financial and recovery practice includes financial documentation, debt-related matters and contractual financial disputes."
       ],
       services: [
         "Banking disputes", "Financial and commercial transactions", "Recovery and debt-related matters",
@@ -410,7 +406,7 @@ window.ILC_DATA = {
       description:
         "Film production agreements, media and entertainment contracts, artist agreements, content licensing and digital media arrangements.",
       body: [
-        "Film, media and entertainment work described in the supplied profile document includes contractual documentation, commercial arrangements and content-related agreements."
+        "Our film, media and entertainment practice covers contractual documentation, commercial arrangements and content-related agreements."
       ],
       services: [
         "Film production agreements", "Media and entertainment contracts", "Artist and talent agreements",
@@ -426,7 +422,7 @@ window.ILC_DATA = {
       description:
         "Family and divorce matters, property and real estate documentation, wills, inheritance and succession planning.",
       body: [
-        "Family, property and succession-related services described in the supplied advocate profile include divorce proceedings, property documentation, wills and inheritance."
+        "Our family, property and succession practice includes divorce proceedings, property documentation, wills and inheritance."
       ],
       services: [
         "Divorce proceedings and family disputes", "Maintenance and custody matters",

@@ -1440,56 +1440,6 @@ p:last-child {
   color: #8e8880;
 }
 
-/* ---------- WhatsApp ---------- */
-.whatsapp-float {
-  position: fixed;
-  right: clamp(1rem, 2.5vw, 2rem);
-  bottom: clamp(1rem, 2.5vw, 2rem);
-  z-index: 90;
-  width: 54px;
-  height: 54px;
-  display: grid;
-  place-items: center;
-  border-radius: 50%;
-  background: #1f9d55;
-  color: #fff;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
-  transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease);
-}
-
-.whatsapp-float:hover {
-  transform: translateY(-4px) scale(1.04);
-  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.55);
-}
-
-.whatsapp-float i {
-  font-size: 28px;
-  line-height: 1;
-}
-
-.whatsapp-float::after {
-  content: attr(data-tip);
-  position: absolute;
-  right: calc(100% + 12px);
-  top: 50%;
-  transform: translateY(-50%) translateX(6px);
-  background: var(--black-3);
-  border: 1px solid var(--line-dark);
-  color: var(--text);
-  white-space: nowrap;
-  font-size: 0.72rem;
-  padding: 0.5rem 0.7rem;
-  opacity: 0;
-  pointer-events: none;
-  transition: opacity 0.25s ease, transform 0.25s ease;
-}
-
-.whatsapp-float:hover::after,
-.whatsapp-float:focus-visible::after {
-  opacity: 1;
-  transform: translateY(-50%) translateX(0);
-}
-
 /* ---------- Misc ---------- */
 .empty-state {
   border: 1px dashed var(--line-dark);
@@ -1692,10 +1642,6 @@ body.ilc-legal-visible {
   .ilc-legal-agree {
     width: 100%;
   }
-}
-
-
-
 }
 
 .gallery-grid {

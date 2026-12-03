@@ -9,8 +9,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 index = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
 
 header = index[index.index('  <a class="skip-link"'):index.index("  <main ")]
-footer = index[index.index("  <footer "):index.index("  <a class=\"whatsapp-float\"")]
-whatsapp = index[index.index("  <a class=\"whatsapp-float\""):index.index("</body>")]
+footer = index[index.index("  <footer "):index.index("</body>")].rstrip() + "\n"
 
 FONTS = ('  <link rel="preconnect" href="https://fonts.googleapis.com">\n'
          '  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
@@ -54,7 +53,7 @@ def write(name, title, description, main, scripts=(), extra=""):
     html = head(title, description, scripts, extra) + header + "  <main id=\"mainContent\">\n" + main + cta(
         "Speak with the chamber",
         "For general enquiries or to request an appointment, please use our contact page. Accessing this website does not create an advocate-client relationship."
-    ) + "  </main>\n\n" + footer + "\n" + whatsapp + "</body>\n</html>\n"
+    ) + "  </main>\n\n" + footer + "</body>\n</html>\n"
     path = os.path.join(ROOT, name)
     with open(path, "w", encoding="utf-8") as handle:
         handle.write(html)
@@ -75,7 +74,7 @@ def banner(eyebrow, title, description, breadcrumb=None):
 
 
 # ---------------- About Us ----------------
-about = banner("About Us", "Our identity, history and philosophy",
+about = banner("About Us", "Our identity and philosophy",
                "Learn how Iustitia Law Chambers LLP approaches legal practice, professional conduct and service across its Mumbai, Bengaluru and Delhi offices.", "About Us")
 about += '''
     <section class="section" aria-labelledby="firmTitle">
@@ -85,22 +84,11 @@ about += '''
           <h2 id="firmTitle" style="margin-top:1.2rem">An Indian chamber built on careful counsel</h2>
           <hr class="gold-rule">
           <p class="lead">Iustitia Law Chambers LLP is an Indian law chamber with offices in Mumbai, Bengaluru and Delhi. The firm's professionals handle litigation, advisory work, research, drafting and documentation across multiple jurisdictions.</p>
-          <p class="muted">The firm's work, as described in the professional profiles supplied to us, includes civil and criminal litigation, commercial disputes, corporate advisory, banking and financial matters, family and property matters, and film, media and entertainment-related legal work.</p>
+          <p class="muted">The firm's work includes civil and criminal litigation, commercial disputes, corporate advisory, banking and financial matters, family and property matters, and film, media and entertainment-related legal work.</p>
         </div>
         <div class="visual-frame" data-reveal data-delay="100">
           <img src="assets/images/offices/office-placeholder.svg" alt="Illustration of the firm's offices and working environment" loading="lazy" width="1200" height="900">
           <p class="visual-frame__caption">Chamber environment</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--paper" aria-labelledby="historyTitle">
-      <div class="container">
-        <div class="section-intro" data-reveal>
-          <span class="eyebrow eyebrow--dark">Our History</span>
-          <h2 id="historyTitle" style="margin-top:1.2rem">The story of the chamber</h2>
-          <hr class="gold-rule" style="border-color:#b08d57">
-          <p>Historical milestones are not published on this website.</p>
         </div>
       </div>
     </section>
@@ -117,7 +105,7 @@ about += '''
         <div data-reveal>
           <span class="eyebrow eyebrow--dark">Our Values</span>
           <h2 id="valuesTitle" style="margin-top:1.2rem">Principles that guide the practice</h2>
-          <p style="margin-top:1.2rem">These principles are drawn from the professional philosophy expressed in the advocate profiles supplied by the firm.</p>
+          <p style="margin-top:1.2rem">These principles guide the chamber's approach to every matter.</p>
         </div>
         <ol class="value-list" data-reveal data-delay="100">
           <li><span class="num" style="color:#896b3e">01</span><div><h3>Knowledge and preparation</h3><p>Legal work demands knowledge, research and thoughtful preparation before advice is given or a matter is presented.</p></div></li>
@@ -163,11 +151,11 @@ about += '''
       </div>
     </section>
 '''
-write("about.html", "About Us", "About Iustitia Law Chambers LLP — our identity, philosophy, approach to legal practice and geographical presence in Mumbai, Bengaluru and Delhi.", about)
+write("about.html", "About Us", "Discover Iustitia Law Chambers LLP — our identity, philosophy, approach to legal practice and offices in Mumbai, Bengaluru and Delhi.", about)
 
 # ---------------- Practice Areas ----------------
 practice = banner("Practice Areas", "Our Practice Areas",
-                  "Areas of legal work drawn from the professional profiles supplied by the firm.", "Practice Areas")
+                  "Explore the areas of legal work handled by Iustitia Law Chambers LLP.", "Practice Areas")
 practice += '''
     <section class="section" aria-labelledby="areaListTitle">
       <div class="container">
@@ -175,7 +163,7 @@ practice += '''
           <div class="section-intro" data-reveal>
             <span class="eyebrow">Areas of Practice</span>
             <h2 id="areaListTitle" style="margin-top:1.2rem">Areas of legal work</h2>
-            <p>Each card has its own detail page describing the work drawn from the professional profiles supplied by the firm.</p>
+            <p>Select a practice area to learn more about the work and services offered.</p>
           </div>
         </div>
         <div class="grid grid--3" id="practiceGrid"></div>
@@ -183,11 +171,11 @@ practice += '''
     </section>
 
 '''
-write("practice-areas.html", "Our Practice Areas", "Practice areas of Iustitia Law Chambers LLP, with individual detail pages for every area.", practice, ["practice-areas.js"])
+write("practice-areas.html", "Our Practice Areas", "Explore the practice areas of Iustitia Law Chambers LLP, including civil and commercial litigation, criminal defence, corporate advisory, banking, media and entertainment, family and property law.", practice, ["practice-areas.js"])
 
 # ---------------- Team ----------------
 team = banner("Our Team", "Our Team",
-              "Leadership, advocates and interns associated with Iustitia Law Chambers LLP. Profiles are sourced from documents supplied by the firm.", "Our Team")
+              "Leadership, advocates and interns associated with Iustitia Law Chambers LLP.", "Our Team")
 team += '''
     <section class="section" aria-labelledby="leadershipTitle">
       <div class="container">
@@ -208,7 +196,7 @@ team += '''
           <div class="section-intro" data-reveal>
             <span class="eyebrow eyebrow--dark">Associates</span>
             <h2 id="associatesTitle" style="margin-top:1.2rem">Advocates working with the firm</h2>
-            <p>Profiles below are reproduced from the information supplied by the firm. Qualifications, enrolment details and experience are shown only where they were provided.</p>
+            <p>Qualifications, enrolment details and experience are shown for each advocate.</p>
           </div>
         </div>
         <div class="grid grid--3" id="associatesGrid"></div>
@@ -221,7 +209,7 @@ team += '''
           <div class="section-intro" data-reveal>
             <span class="eyebrow">Interns</span>
             <h2 id="internTitle" style="margin-top:1.2rem">Legal intern</h2>
-            <p>Interns are listed separately from advocates. Personal contact details from source documents are not published.</p>
+            <p>Interns are listed separately from advocates.</p>
           </div>
         </div>
         <div class="grid grid--3" id="internGrid"></div>
@@ -229,11 +217,11 @@ team += '''
     </section>
 
 '''
-write("team.html", "Our Team", "Meet the leadership, advocates and legal intern associated with Iustitia Law Chambers LLP in Mumbai, Bengaluru and Delhi.", team, ["team.js"])
+write("team.html", "Our Team", "Meet the leadership, advocates and legal intern at Iustitia Law Chambers LLP across Mumbai, Bengaluru and Delhi.", team, ["team.js"])
 
 # ---------------- Publications ----------------
 pubs = banner("Publications", "Publications",
-              "Legal articles, updates, research notes and editorial contributions approved by the firm.", "Publications")
+              "Legal articles, updates and research notes from Iustitia Law Chambers LLP.", "Publications")
 pubs += '''
     <section class="section" aria-labelledby="articleListTitle">
       <div class="container">
@@ -241,7 +229,7 @@ pubs += '''
           <div class="section-intro" data-reveal>
             <span class="eyebrow">Articles &amp; Notes</span>
             <h2 id="articleListTitle" style="margin-top:1.2rem">Latest entries</h2>
-            <p>General legal information and updates for public awareness. More entries will be added in future.</p>
+            <p>General legal information and updates for public awareness.</p>
           </div>
         </div>
         <div id="publicationsList"></div>
@@ -251,13 +239,13 @@ pubs += '''
     <section class="section section--paper" aria-labelledby="policyTitle">
       <div class="container section-intro" data-reveal>
         <span class="eyebrow eyebrow--dark">Publication Policy</span>
-        <h2 id="policyTitle" style="margin-top:1.2rem">Editorial standards</h2>
+        <h2 id="policyTitle" style="margin-top:1.2rem">General information</h2>
         <hr class="gold-rule" style="border-color:#b08d57">
-        <p>Articles should be prepared or approved by the firm's legal professionals, include accurate publication dates and avoid client-confidential information. Nothing on this website should be treated as legal advice for a specific matter.</p>
+        <p>Publications are provided for general information and public awareness. Nothing on this website should be treated as legal advice for a specific matter.</p>
       </div>
     </section>
 '''
-write("publications.html", "Publications", "Legal articles, research notes and editorial contributions for Iustitia Law Chambers LLP, with a clearly marked disclaimer.", pubs, ["publications.js"])
+write("publications.html", "Publications", "Legal articles and public legal information from Iustitia Law Chambers LLP, including notes on cheque dishonour and insolvency and bankruptcy in India.", pubs, ["publications.js"])
 
 # ---------------- Contact ----------------
 OFFICES = [
@@ -304,7 +292,7 @@ jsonld = jsonld.rstrip(",") + '''
 '''
 
 contact = banner("Contact Us", "Contact the Chamber",
-                 "Offices across Mumbai, Bengaluru and Delhi. Reach the chamber by phone, WhatsApp or email.", "Contact Us")
+                 "Offices across Mumbai, Bengaluru and Delhi. Reach the chamber by phone or email.", "Contact Us")
 contact += '''
     <section class="section" aria-labelledby="enquiryTitle">
       <div class="container contact-layout">
@@ -358,13 +346,10 @@ contact += '''
             <p class="form-consent-note">By submitting this form, you acknowledge that your personal information will be collected and used by Iustitia Law Chambers LLP for the purpose of responding to your enquiry, in accordance with our <a href="privacy.html">Privacy Policy</a>.</p>
             <div class="form-status" id="formStatus" role="status" hidden></div>
           </form>
-          <p class="muted" style="margin-top:1.2rem;font-size:0.8rem"><strong>Implementation note:</strong> no form service is connected. Validation runs in the browser and a draft email is opened for the visitor to review and send. See <code>js/form.js</code> for the documented integration point.</p>
         </div>
         <aside class="contact-aside" data-reveal data-delay="100">
           <h2>Contact information</h2>
-          <p>Contact details are held in <code>js/data.js</code> and should be verified once more before publication.</p>
           <div class="contact-detail"><span>Official contact number</span><p data-contact="phone">+91 7975336256</p></div>
-          <div class="contact-detail"><span>Official WhatsApp number</span><p data-contact="whatsapp">+91 7975336256</p></div>
           <div class="contact-detail"><span>Official email address</span><p><a data-contact-href="email" href="mailto:iustitialawchambers@gmail.com"><span data-contact="email">iustitialawchambers@gmail.com</span></a></p></div>
           <p class="muted" style="margin-top:1.5rem;font-size:0.82rem">For general information only. Accessing this page or sending an enquiry does not create an advocate-client relationship.</p>
         </aside>
@@ -377,7 +362,7 @@ contact += '''
           <div class="section-intro" data-reveal>
             <span class="eyebrow">Our Offices</span>
             <h2 id="officesTitle" style="margin-top:1.2rem">Five locations</h2>
-            <p>Each map uses the exact office address as a search query. No unverified map coordinates are hard-coded.</p>
+            <p>Find each office on the map and get directions.</p>
           </div>
         </div>
         <div class="grid grid--2" data-reveal>
@@ -385,7 +370,7 @@ contact += '''
       </div>
     </section>
 '''
-write("contact.html", "Contact Us", "Contact Iustitia Law Chambers LLP across offices in Mumbai, Bengaluru and Delhi, with an enquiry form and location maps.", contact, ["form.js"], extra=jsonld)
+write("contact.html", "Contact Us", "Contact Iustitia Law Chambers LLP at its offices in Mumbai and Bengaluru, with an enquiry form, phone, email and location maps.", contact, ["form.js"], extra=jsonld)
 
 # ---------------- Disclaimer ----------------
 disc = banner("Legal Notice", "Website Disclaimer",
@@ -464,19 +449,17 @@ disc += '''
           <span class="eyebrow">Content Standards</span>
           <h2 id="contentTitle" style="margin-top:1.2rem">Accuracy and review</h2>
           <hr class="gold-rule">
-          <p>Information on this website is drawn from material supplied to the firm. No claim is made regarding guaranteed outcomes, rankings, success rates or testimonials.</p>
-          <p>All content should be reviewed and approved by the firm's legal professionals for compliance with applicable Bar Council of India rules and professional conduct requirements before publication.</p>
+          <p>Information on this website is general in nature. No claim is made regarding guaranteed outcomes, rankings, success rates or testimonials.</p>
         </div>
         <div class="card" data-reveal data-delay="100">
           <h3>Website details</h3>
           <p>Contact number: <span data-contact="phone">+91 7975336256</span></p>
-          <p>WhatsApp: <span data-contact="whatsapp">+91 7975336256</span></p>
           <p>Email: <a data-contact-href="email" href="mailto:iustitialawchambers@gmail.com"><span data-contact="email">iustitialawchambers@gmail.com</span></a></p>
         </div>
       </div>
     </section>
 '''
-write("disclaimer.html", "Website Disclaimer", "Disclaimer for Iustitia Law Chambers LLP: general information only, no legal advice, no advocate-client relationship and no confidential submissions.", disc)
+write("disclaimer.html", "Website Disclaimer", "Website disclaimer for Iustitia Law Chambers LLP: general information only, no legal advice, no advocate-client relationship and no confidential submissions.", disc)
 
 # ---------------- Privacy Policy ----------------
 privacy = banner("Legal", "Privacy Policy",
@@ -541,7 +524,7 @@ privacy += '''
       </div>
     </section>
 '''
-write("privacy.html", "Privacy Policy", "Privacy policy of Iustitia Law Chambers LLP covering information collected through the contact form, how it is used, shared, secured and retained.", privacy)
+write("privacy.html", "Privacy Policy", "Privacy policy of Iustitia Law Chambers LLP explaining how personal information submitted through the contact form is collected, used, shared, secured and retained.", privacy)
 
 # ---------------- Terms of Use ----------------
 terms = banner("Legal", "Terms of Use",
@@ -626,7 +609,7 @@ terms += '''
       </div>
     </section>
 '''
-write("terms.html", "Terms of Use", "Terms of use for the Iustitia Law Chambers LLP website, covering website purpose, no legal advice, no advocate-client relationship, intellectual property and liability.", terms)
+write("terms.html", "Terms of Use", "Terms of use for the Iustitia Law Chambers LLP website, covering its purpose, no legal advice, no advocate-client relationship, intellectual property and liability.", terms)
 
 # ---------------- Gallery ----------------
 gallery_dir = os.path.join(ROOT, "assets", "images", "gallery")
@@ -660,6 +643,6 @@ gallery += '''        </div>
       </div>
     </section>
 '''
-write("gallery.html", "Gallery", "Photo gallery of Iustitia Law Chambers LLP.", gallery, ["gallery.js"])
+write("gallery.html", "Gallery", "Photo gallery of Iustitia Law Chambers LLP, featuring moments from the chamber and its professional team.", gallery, ["gallery.js"])
 
 print("Inner page build complete.")

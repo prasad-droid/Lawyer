@@ -25,7 +25,7 @@
     if (!node) return;
     var items = limit ? articles.slice(0, limit) : articles;
     if (!items.length) {
-      node.innerHTML = '<p class="empty-state">No publications are listed at this time. More entries will be added in future.</p>';
+      node.innerHTML = '<p class="empty-state">No publications are listed at this time.</p>';
       return;
     }
     node.innerHTML = items.map(row).join("");

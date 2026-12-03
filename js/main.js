@@ -1,6 +1,6 @@
 /* ============================================================
    Shared site behaviour: navigation, reveals, contact values,
-   WhatsApp link, accessibility helpers.
+   accessibility helpers.
    ============================================================ */
 
 (function () {
@@ -115,22 +115,6 @@
       node.setAttribute("href", "mailto:" + contact.email);
     }
   });
-
-  /* ---------- WhatsApp (configurable number in js/data.js) ---------- */
-  var whatsapp = document.getElementById("whatsappLink");
-  if (whatsapp) {
-    var number = String(contact.whatsapp || "").replace(/\D/g, "");
-    var message = encodeURIComponent(contact.whatsappMessage || "Hello, I would like to enquire about legal services.");
-    if (number.length >= 8) {
-      whatsapp.setAttribute("href", "https://wa.me/" + number + "?text=" + message);
-      whatsapp.setAttribute("target", "_blank");
-      whatsapp.setAttribute("rel", "noopener noreferrer");
-      whatsapp.setAttribute("data-tip", "Enquire on WhatsApp");
-    } else {
-      whatsapp.setAttribute("href", base + "contact.html");
-      whatsapp.setAttribute("data-tip", "WhatsApp number to be configured");
-    }
-  }
 
   /* ---------- Scroll reveals ---------- */
   var revealNodes = document.querySelectorAll("[data-reveal]");
