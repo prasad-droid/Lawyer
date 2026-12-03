@@ -15,6 +15,7 @@ PHOTOS = {
     "Roshani.jpeg": "roshani.jpeg",
     "dharmesh.jpeg": "sangani.jpeg",
     "Harish.jpeg": "harish.jpeg",
+    "ravi.jpeg": "ravi.jpeg",
     "sonu.jpeg": "sonu.jpeg",
     "Rakshanda.jpeg": "rakshanda.jpeg",
     "Shagufta.jpeg": "shagufta.jpeg",

@@ -231,6 +231,32 @@ window.ILC_DATA = {
     },
 
     {
+      slug: "ravi",
+      name: "Adv. Ravi Verma",
+      fullName: "Adv. Ravi Verma",
+      designation: "Advocate, Delhi High Court",
+      sourceDesignation: null,
+      category: "associate",
+      location: "Delhi",
+      specialization: "Advocate practising before the Delhi High Court",
+      intro:
+        "Advocate enrolled with the Delhi High Court, holding B.A. LL.B. and practising before the Delhi High Court.",
+      portrait: "ravi.jpeg",
+      qualifications: ["B.A. LL.B."],
+      experience: null,
+      languages: null,
+      previousExperience: null,
+      biography: [
+        "Adv. Ravi Verma (B.A. LL.B.) is an advocate enrolled with the Delhi High Court.",
+        "He holds a B.A. LL.B. degree and practises before the Delhi High Court."
+      ],
+      focus: ["Advocacy before the Delhi High Court"],
+      forums: ["Delhi High Court"],
+      additional: null,
+      email: "ravikumar7534@gmail.com",
+    },
+
+    {
       slug: "sonu",
       name: "Adv. Sonu Mandal",
       fullName: "Adv. Sonu Mandal",

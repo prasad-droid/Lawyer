@@ -44,11 +44,14 @@
       ["Location", p.location],
       ["Experience", p.experience],
       ["Enrolment", p.enrolment],
-      ["Languages", p.languages && p.languages.length ? p.languages.join(", ") : null]
+      ["Languages", p.languages && p.languages.length ? p.languages.join(", ") : null],
+      ["Email", p.email ? '<a href="mailto:' + ILC.esc(p.email) + '">' + ILC.esc(p.email) + '</a>' : null],
+      ["Phone", p.phone ? '<a href="tel:' + ILC.esc(String(p.phone).replace(/\s+/g, "")) + '">' + ILC.esc(p.phone) + '</a>' : null]
     ].filter(function (pair) { return !!pair[1]; });
 
     var factHtml = facts.map(function (pair) {
-      return "<div><dt>" + ILC.esc(pair[0]) + "</dt><dd>" + ILC.esc(pair[1]) + "</dd></div>";
+      var value = pair[0] === "Email" || pair[0] === "Phone" ? pair[1] : ILC.esc(pair[1]);
+      return "<div><dt>" + ILC.esc(pair[0]) + "</dt><dd>" + value + "</dd></div>";
     }).join("");
 
     var entertainment = "";
