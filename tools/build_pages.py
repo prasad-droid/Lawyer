@@ -144,7 +144,7 @@ about += '''
           <a class="text-link" href="contact.html#offices">View All Offices <span class="arrow" aria-hidden="true">→</span></a>
         </div>
         <div class="grid grid--3" data-reveal>
-          <div class="office-card"><h3>Mumbai</h3><address>Andheri Office · Malad Office · Malwani Office 1 · Malwani Office 2</address></div>
+          <div class="office-card"><h3>Mumbai</h3><address>Andheri Office · Malad Office · Malad, Gaikwad Nagar Office 1 · Malad, Gaikwad Nagar Office 2</address></div>
           <div class="office-card"><h3>Bengaluru</h3><address>Bangalore Office, No. 26, 1st Floor, 5th Cross, Sampige Road, Malleshwaram, Bangalore-03.</address></div>
           
         </div>
@@ -251,8 +251,8 @@ write("publications.html", "Publications", "Legal articles and public legal info
 OFFICES = [
     ("Andheri Office", "7th Floor, Blue Wave Building, Off New Link Rd, Veera Desai Industrial Estate, Andheri West, Mumbai, Maharashtra 400053.", "Mumbai", "400053", "Maharashtra"),
     ("Malad Office", "Building A, Flat No. 4, Plot No. 371, S.V. Road, Malad West, Mumbai – 400064.", "Mumbai", "400064", "Maharashtra"),
-    ("Malwani Office 1", "66/528A, MHB Colony, Gate No. 08, Gaikwad Nagar, Malad West, Mumbai – 400095.", "Mumbai", "400095", "Maharashtra"),
-    ("Malwani Office 2", "84/669, MHB Colony, Gate No. 08, Gaikwad Nagar, Malad West, Mumbai – 400095.", "Mumbai", "400095", "Maharashtra"),
+    ("Malad, Gaikwad Nagar Office 1", "66/528A, MHB Colony, Gate No. 08, Gaikwad Nagar, Malad West, Mumbai – 400095.", "Mumbai", "400095", "Maharashtra"),
+    ("Malad, Gaikwad Nagar Office 2", "84/669, MHB Colony, Gate No. 08, Gaikwad Nagar, Malad West, Mumbai – 400095.", "Mumbai", "400095", "Maharashtra"),
     ("Bangalore Office", "No. 26, 1st Floor, 5th Cross, Sampige Road, Malleshwaram, Bangalore-03.", "Bengaluru", "560003", "Karnataka"),
 ]
 
@@ -328,8 +328,8 @@ contact += '''
                   <option value="">Select an office</option>
                   <option>Andheri Office, Mumbai</option>
                   <option>Malad Office, Mumbai</option>
-                  <option>Malwani Office 1, Mumbai</option>
-                  <option>Malwani Office 2, Mumbai</option>
+                  <option>Malad, Gaikwad Nagar Office 1, Mumbai</option>
+                  <option>Malad, Gaikwad Nagar Office 2, Mumbai</option>
                   <option>Bangalore Office, Bengaluru</option>
                   <option>No preference</option>
                 </select>

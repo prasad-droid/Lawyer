@@ -102,7 +102,7 @@ people = [
     ("roshani", "RSK", "ADV. R. SHRINATH KHARVAR"),
     ("sangani", "DS", "DHARMESH SANGANI"),
     ("harish", "HKM", "ADV. HARISH KUMAR M.C."),
-    ("sonu", "SM", "ADV. SONU MANDAL"),
+    ("sonu", "SM", "ADV. Adv. Sonu K Malnad"),
     ("rakshanda", "RU", "ADV. RAKSHANDA UPADHYAY"),
     ("shagufta", "SS", "SHAIKH SHAGUFTA"),
 ]

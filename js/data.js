@@ -39,15 +39,15 @@ window.ILC_DATA = {
       city: "Mumbai, Maharashtra"
     },
     {
-      slug: "malwani-1",
-      name: "Malwani Office 1",
+      slug: "malad-gaikwad-nagar-office-1",
+      name: "Malad, Gaikwad Nagar Office 1",
       address:
         "66/528A, MHB Colony, Gate No. 08, Gaikwad Nagar, Malad West, Mumbai – 400095.",
       city: "Mumbai, Maharashtra"
     },
     {
-      slug: "malwani-2",
-      name: "Malwani Office 2",
+      slug: "malad-gaikwad-nagar-office-2",
+      name: "Malad, Gaikwad Nagar Office 2",
       address:
         "84/669, MHB Colony, Gate No. 08, Gaikwad Nagar, Malad West, Mumbai – 400095.",
       city: "Mumbai, Maharashtra"
@@ -254,8 +254,8 @@ window.ILC_DATA = {
 
     {
       slug: "sonu",
-      name: "Adv. Sonu Mandal",
-      fullName: "Adv. Sonu Mandal",
+      name: "Adv. Sonu K Malnad",
+      fullName: "Adv. Sonu K Malnad",
       designation: "Advocate",
       sourceDesignation: null,
       category: "associate",
@@ -278,6 +278,37 @@ window.ILC_DATA = {
         "Litigation & Advocacy", "Legal Research", "Drafting & Documentation", "Legal Advisory", "Court Proceedings"
       ],
       additional: ["Committed to Justice, Integrity and Professional Excellence."]
+    },
+
+    {
+      slug: "ambarish",
+      name: "Adv. Ambarish Varma B.",
+      fullName: "Adv. Ambarish Varma B.",
+      designation: "Advocate",
+      sourceDesignation: "Advocate | Karnataka High Court, Bengaluru",
+      category: "associate",
+      location: "Bengaluru, Karnataka",
+      specialization: "Criminal litigation, civil disputes and property-related matters",
+      intro:
+        "Advocate practising in Bengaluru, with a focus on criminal litigation, civil disputes and property-related matters before appropriate courts and judicial forums.",
+      portrait: "ambarish.jpeg",
+      qualifications: null,
+      experience: null,
+      enrolment: null,
+      languages: null,
+      previousExperience: null,
+      biography: [
+        "Advocate Ambarish Varma B. is a legal professional practicing in Bengaluru, with experience and a keen focus on criminal litigation, civil disputes and property-related matters. He is involved in handling diverse legal matters, representing clients and assisting in proceedings before the appropriate courts and judicial forums.",
+        "His areas of practice include criminal law, civil litigation, property disputes and related legal matters. His approach emphasizes thorough legal research, effective case preparation, strategic drafting and diligent representation. He is committed to providing practical legal solutions while maintaining the highest standards of professional ethics, integrity and dedication to the administration of justice."
+      ],
+      focus: [
+        "Criminal Law",
+        "Civil Litigation",
+        "Property Disputes",
+        "Related Legal Matters"
+      ],
+      forums: ["Karnataka High Court, Bengaluru"],
+      additional: null
     },
 
     {
