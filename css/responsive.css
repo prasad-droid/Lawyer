@@ -42,8 +42,15 @@
   }
 
   .primary-nav {
-    position: fixed;
-    inset: 72px 0 0;
+    /* The nav sits inside the sticky .site-header, which is a positioned
+       ancestor — so position: fixed would resolve against the 72px header
+       (top: 72px + bottom: 0 collapses to zero height). Anchor the drawer
+       absolutely below the header instead. */
+    position: absolute;
+    top: 72px;
+    left: 0;
+    right: 0;
+    bottom: auto;
     background: rgba(12, 12, 12, 0.985);
     backdrop-filter: blur(18px);
     border-top: 1px solid var(--line-dark);
